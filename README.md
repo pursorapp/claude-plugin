@@ -24,8 +24,9 @@ claude plugin install pursor@pursor
 ```
 
 The first call opens pursor.com: sign in, approve, and from then on
-Claude reads Pursor as you. In claude.ai or Cowork, add
-`https://pursor.com/api/mcp` as a custom connector instead.
+Claude reads Pursor as you. In claude.ai or Cowork, add Pursor from
+Claude's directory (https://claude.ai/directory/pursor), or add
+`https://pursor.com/api/mcp` as a custom connector.
 
 ## What it reads
 
