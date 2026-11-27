@@ -7,8 +7,8 @@ open cashflow sheet, and a question put to the ledger through Pursor's
 Ask.
 
 It reads. Nothing here posts, drafts, codes, signs or moves a card.
-Every verb stays on the card in Pursor, with its trail and its Undo, and
-every answer ends with the link to the page that holds it.
+Every verb stays on the card in Pursor, with its trail, and every answer
+ends with the link to the page that holds it.
 
 ## Getting Pursor
 
@@ -50,9 +50,9 @@ Disconnect". Signing out everywhere ends it too. In Claude Code,
 | Tool | What it returns |
 | --- | --- |
 | `clients` | The clients you can see, with what each needs today |
-| `today` | What needs a person at a client today, one line per card |
+| `today` | The client's Inbox: what needs a person today, one line per card |
 | `card` | One card whole, with its reason, its cause where Pursor investigated, and the verb it carries |
-| `close` | The month's close: which day of five, the five steps, the rows of one |
+| `close` | The month's close: the day, what needs a person, the five boxes, the rows behind one |
 | `reconcile` | Every account the close reconciles, one line each, with one of five words |
 | `account` | One account's view for a month: the books against the bank or the rail |
 | `cashflow` | The open sheet: the week, the low point, week one, what moved since last week |
