@@ -4,7 +4,7 @@
   "plugins": [
     {
       "name": "pursor",
-      "description": "Read a client's finance work from Pursor: Today, the close, reconciliations, accounts, the cashflow, and ask its ledger a question. Read-only.",
+      "description": "Your company's connected systems in Claude, with the access your company gave you.",
       "source": "./",
       "category": "productivity",
       "homepage": "https://pursor.com/plugin"

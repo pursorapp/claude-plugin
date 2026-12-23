@@ -1,20 +1,30 @@
 # Pursor for Claude
 
-Read a client's finance work from Pursor inside Claude Code, Cowork or
-claude.ai: what needs a person today, where the month-end close stands,
-every account the close reconciles, one account's view for a month, the
-open cashflow sheet, and a question put to the ledger through Pursor's
-Ask.
+Your company's connected systems in Claude, with the access your company
+gave you.
 
-It reads. Nothing here posts, drafts, codes, signs or moves a card.
-Every verb stays on the card in Pursor, with its trail, and every answer
-ends with the link to the page that holds it.
+Pursor is where a company connects its systems once, decides who sees
+what, and sees the agents its people build. This is how your Claude
+reaches what your company connected.
+
+- **One connection.** Your company connects a system to Pursor once, and
+  everyone's Claude can use it. You add Pursor; you don't add each system
+  yourself.
+- **Your own access.** You read the kinds of data your company switched
+  on for you. Where one is off, Claude tells you which, and who can turn
+  it on.
+- **Your agents, listed.** A repeating job you build in Claude appears on
+  your company's Agents page under your name, with how often it runs.
+- **Recorded.** Every request is recorded under your name. Your company
+  sees how many, never what you asked.
+
+What you can read depends on what your company has connected. Claude
+cannot post or change anything in those systems.
 
 ## Getting Pursor
 
-Pursor is set up for your company by your accounting firm or by us; to
-start, talk to us at https://pursor.com/contact. The plugin reads an
-account you already have.
+Start at https://pursor.com/start. If your company already uses Pursor,
+ask an admin there to add you on Team.
 
 ## Install
 
@@ -24,39 +34,46 @@ claude plugin install pursor@pursor
 ```
 
 The first call opens pursor.com: sign in, approve, and from then on
-Claude reads Pursor as you. In claude.ai or Cowork, add Pursor from
+Claude uses Pursor as you. In claude.ai or Cowork, add Pursor from
 Claude's directory (https://claude.ai/directory/pursor), or add
 `https://pursor.com/api/mcp` as a custom connector.
 
 ## What it reads
 
-Exactly what you can see in Pursor, as you. A person at the client reads
-their own company; a person at the servicing firm reads the clients the
-firm lets them see. Payroll's cards and its page are never read from here.
+The kinds of data your company switched on for you, and no others. A
+person at a firm that serves a company reads that company only once its
+team has accepted them.
 
 ## What it records
 
-Every tool call is recorded under your name: which tool, which client,
-how long. A question through Ask is recorded as Pursor's Ask records
-every question. Nothing is shared with anyone else.
+Every tool call is recorded under your name: which tool, which company,
+how long. Your company sees a count of your requests, never what you
+asked. A repeating job that announces itself is listed on the company's
+Agents page with its name, what it says it does, its owner and its runs.
 
 ## Disconnect
 
-On your Team page in Pursor, your row reads "Connected to Claude ·
-Disconnect". Signing out everywhere ends it too. In Claude Code,
-`claude mcp logout pursor`.
+On Connections in Pursor, the "Your AI" line has Disconnect. Signing out
+everywhere ends it too. In Claude Code, `claude mcp logout pursor`.
 
 ## Tools
 
 | Tool | What it returns |
 | --- | --- |
-| `clients` | The clients you can see, with what each needs today |
-| `today` | The client's Inbox: what needs a person today, one line per card |
-| `card` | One card whole, with its reason, its cause where Pursor investigated, and the verb it carries |
-| `close` | The month's close: the day, what needs a person, the five boxes, the rows behind one |
-| `reconcile` | Every account the close reconciles, one line each, with one of five words |
-| `account` | One account's view for a month: the books against the bank or the rail |
-| `cashflow` | The open sheet: the week, the low point, week one, what moved since last week |
-| `ask` | A question to the ledger through Pursor's Ask, read-only, recorded |
+| `clients` | The companies you can see |
+| `agent` | Lists a repeating job on the company's Agents page, under your name |
+| `ask` | A question put to what the company has connected, recorded; for a person with every kind of data on |
+
+For a company with an accounting system connected, and a person with
+Accounting on:
+
+| Tool | What it returns |
+| --- | --- |
+| `today` | The Inbox: what needs a person today, one line per card |
+| `card` | One card whole, with its reason and the answer it carries |
+| `close` | The month's close: what needs a person, and the rows behind it |
+| `reconcile` | Every account the close reconciles, one line each |
+| `account` | One account for a month: the books against the bank or the rail |
+| `cashflow` | The open twelve-week sheet, where the company has it |
 
 Documentation: https://pursor.com/plugin

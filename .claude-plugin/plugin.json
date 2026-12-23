@@ -1,8 +1,8 @@
 {
   "name": "pursor",
   "displayName": "Pursor",
-  "version": "0.1.2",
-  "description": "Read a client's finance work from Pursor: Today, the close, reconciliations, accounts, the cashflow, and ask its ledger a question. Read-only.",
+  "version": "0.1.3",
+  "description": "Your company's connected systems in Claude, with the access your company gave you.",
   "author": {
     "name": "Pursor",
     "url": "https://pursor.com"
@@ -16,10 +16,10 @@
   "termsOfServiceUrl": "https://pursor.com/terms",
   "icon": "icon.png",
   "keywords": [
-    "finance",
-    "accounting",
-    "month-end close",
-    "reconciliation",
-    "cashflow"
+    "company data",
+    "connections",
+    "access",
+    "agents",
+    "finance"
   ]
 }
