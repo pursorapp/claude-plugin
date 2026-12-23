@@ -4,7 +4,7 @@
   "plugins": [
     {
       "name": "pursor",
-      "description": "Your company's connected systems in Claude, with the access your company gave you.",
+      "description": "Connect all your company's systems in one place, decide who gets access to what, and when your people build agents in Claude, Pursor registers them and reports on their activity.",
       "source": "./",
       "category": "productivity",
       "homepage": "https://pursor.com/plugin"

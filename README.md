@@ -1,25 +1,23 @@
 # Pursor for Claude
 
-Your company's connected systems in Claude, with the access your company
-gave you.
+Pursor is your company's control panel for AI.
 
-Pursor is where a company connects its systems once, decides who sees
-what, and sees the agents its people build. This is how your Claude
-reaches what your company connected.
+Centralize all your system connections by connecting each system to
+Pursor once. Everyone in the company adds the Pursor MCP to their Claude
+and works from the same connections, instead of each person setting up a
+subset of their own.
 
-- **One connection.** Your company connects a system to Pursor once, and
-  everyone's Claude can use it. You add Pursor; you don't add each system
-  yourself.
-- **Your own access.** You read the kinds of data your company switched
-  on for you. Where one is off, Claude tells you which, and who can turn
-  it on.
-- **Your agents, listed.** A repeating job you build in Claude appears on
-  your company's Agents page under your name, with how often it runs.
-- **Recorded.** Every request is recorded under your name. Your company
-  sees how many, never what you asked.
+Decide who gets access to what with granular data access controls for
+each person. Their Claude gets only what you allowed, and tells them who
+to ask when they need more access. When someone leaves, you remove them
+once.
 
-What you can read depends on what your company has connected. Claude
-cannot post or change anything in those systems.
+See the agents your people build. When someone builds a repeating job in
+Claude, Pursor registers it under their name and reports what it does,
+how often it runs and when it last ran.
+
+Every request is recorded. You see how many each person makes, never
+what they asked.
 
 ## Getting Pursor
 

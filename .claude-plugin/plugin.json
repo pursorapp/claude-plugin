@@ -1,8 +1,8 @@
 {
   "name": "pursor",
   "displayName": "Pursor",
-  "version": "0.1.3",
-  "description": "Your company's connected systems in Claude, with the access your company gave you.",
+  "version": "0.1.4",
+  "description": "Connect all your company's systems in one place, decide who gets access to what, and when your people build agents in Claude, Pursor registers them and reports on their activity.",
   "author": {
     "name": "Pursor",
     "url": "https://pursor.com"
